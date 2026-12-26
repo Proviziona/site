@@ -28,6 +28,12 @@ O planejamento está nas [issues](https://github.com/Proviziona/site/issues).
 
 Leia o [guia de contribuição](CONTRIBUTING.md).
 
-## Licença
+## Licença e marca
 
-A licença deste repositório ainda não foi definida. A licença AGPL-3.0 do aplicativo não se aplica automaticamente ao conteúdo daqui.
+Copyright © 2026 [Felipe dos Santos Cavalca](https://github.com/Felipe-Cavalca).
+
+- **Código:** [MIT](LICENSE).
+- **Textos e documentação:** [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](LICENSES/CC-BY-4.0.txt).
+- **Marca:** o nome e a logo "Proviziona" são reservados e não estão incluídos nessas licenças. Você pode citar o nome para se referir ao projeto, mas não usá-lo, nem a logo, como identidade de outro produto ou de forma que sugira vínculo oficial.
+
+Estas licenças valem somente para este repositório. O aplicativo tem [licença própria](https://github.com/Proviziona/proviziona/blob/main/LICENSE).

@@ -31,4 +31,4 @@ docs: explica como publicar o site
 
 ## Licença
 
-A licença deste repositório ainda não foi definida. Se a sua contribuição depender disso, pergunte na issue antes de começar.
+Ao enviar uma contribuição, você concorda que o código será distribuído sob a licença [MIT](LICENSE), e os textos e a documentação, sob a [CC BY 4.0](LICENSES/CC-BY-4.0.txt). O nome e a logo "Proviziona" continuam reservados.
