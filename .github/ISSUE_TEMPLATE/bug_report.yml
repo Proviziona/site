@@ -1,0 +1,49 @@
+name: Relatar um problema
+description: Informe um erro no site, como link quebrado, texto incorreto ou problema de exibição.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: Obrigado por ajudar a melhorar o site do Proviziona. Para problemas no aplicativo, use o repositório Proviziona/proviziona. Não inclua dados pessoais ou segredos.
+  - type: checkboxes
+    attributes:
+      label: Verificações
+      options:
+        - label: Procurei por issues existentes sobre o mesmo problema.
+          required: true
+        - label: Removi dados pessoais e segredos do relato.
+          required: true
+  - type: input
+    attributes:
+      label: Página
+      description: Informe o endereço da página ou o arquivo com o problema.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Ambiente
+      description: Sistema operacional, navegador e dispositivo.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Passos para reproduzir
+      description: Liste os menores passos que reproduzem o problema.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Resultado esperado
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Resultado observado
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Contexto adicional
+      description: Capturas ou outras informações úteis.
