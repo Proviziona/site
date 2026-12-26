@@ -1,0 +1,31 @@
+name: Sugerir uma melhoria
+description: Proponha uma melhoria de conteúdo, navegação ou aparência do site.
+title: "[Ideia]: "
+labels:
+  - enhancement
+body:
+  - type: checkboxes
+    attributes:
+      label: Verificação
+      options:
+        - label: Procurei por issues existentes sobre a mesma necessidade.
+          required: true
+  - type: textarea
+    attributes:
+      label: Problema
+      description: Que dificuldade existe hoje? Dê um exemplo concreto.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Solução proposta
+      description: Como você imagina que o site poderia resolver isso?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Alternativas consideradas
+  - type: textarea
+    attributes:
+      label: Dependências externas
+      description: A proposta carrega scripts, fontes, rastreadores ou serviços de terceiros?
